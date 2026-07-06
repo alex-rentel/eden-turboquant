@@ -45,14 +45,14 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-codebooks = ["scipy>=1.10.0"]
+codebooks = ["scipy>=1.15.3"]
 dev = [
-    "pytest>=7.0",
-    "pytest-cov>=4.0",
-    "scipy>=1.10.0",
-    "ruff>=0.5",
-    "pyright>=1.1.350",
-    "psutil>=5.9",  # required by benchmarks/run_full_suite.py for memory profiling
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "scipy>=1.15.3",
+    "ruff>=0.15.20",
+    "pyright>=1.1.411",
+    "psutil>=7.2.2",  # required by benchmarks/run_full_suite.py for memory profiling
 ]
 
 [project.urls]
