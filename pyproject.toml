@@ -39,9 +39,9 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "mlx>=0.31.0",
-    "mlx-lm>=0.20.0",
-    "numpy>=1.24.0",
+    "mlx>=0.31.2",
+    "mlx-lm>=0.31.3",
+    "numpy>=2.2.6",
 ]
 
 [project.optional-dependencies]
